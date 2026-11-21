@@ -1,9 +1,6 @@
-# General options.
-endOfLine: lf
-proseWrap: preserve
 printWidth: 90
 tabWidth: 2
 useTabs: false
-
-# XML-specific options.
 bracketSameLine: true
+endOfLine: lf
+proseWrap: preserve

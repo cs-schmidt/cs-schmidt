@@ -1,21 +1,7 @@
 {
   "private": true,
-  "description": "GitHub profile README repository.",
-  "homepage": "https://github.com/cs-schmidt/cs-schmidt#readme",
-  "bugs": {
-    "url": "https://github.com/cs-schmidt/cs-schmidt/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/cs-schmidt/cs-schmidt.git"
-  },
-  "author": {
-    "name": "Ethan Schmidt",
-    "email": "ebs.euler@gmail.com",
-    "url": "https://github.com/cs-schmidt"
-  },
   "scripts": {
-    "format": "sort-package-json package.json && prettier --plugin=@prettier/plugin-xml --ignore-unknown --write .",
+    "format": "prettier --plugin=@prettier/plugin-xml --ignore-unknown --write .",
     "prepare": "husky install"
   },
   "devDependencies": {
@@ -24,7 +10,6 @@
     "@prettier/plugin-xml": "^3.1.1",
     "husky": "^8.0.1",
     "lint-staged": "^13.0.3",
-    "prettier": "^3.0.0",
-    "sort-package-json": "^2.5.1"
+    "prettier": "^3.0.0"
   }
 }
